@@ -278,25 +278,22 @@
 </div>
 
 <script>
-// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-//  PROJECT DATA
-//  Replace `cover` and items with your real files when ready.
-//  For images: { type: 'image', url: 'bilder/xxx.jpg', title: '...' }
-//  For videos: { type: 'video', url: 'YOUTUBE_ID',    title: '...' }
-// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 
 const projects = [
   {
-    name: 'Ai-doll',
-    slug: 'ai-doll',
+    name: 'Camerainstallations',
+    slug: 'Camerainstallations',
     year: '2024',
     medium: 'Installation · Interactive object',
     cover: 'bilder/1cover.jpg',
     description: [
-      "Ai-doll is a doll fitted with a wifi camera that can be carried around. It was exhibited once, in a repurposed old hotel near Hauptbahnhof Munich, where it was connected to a screen in a room meant to be the 'surveillance' room. Visitors were invited to pick up the doll, carry it around, and leave it in another room, then others try to find it again as part of a game. Along the way, the doll tells them stories about its dark past. A motion sensor lets it know when to speak to approaching visitors."
+      "The doll fitted with a wifi camera that can be carried around. It was exhibited once, in a repurposed old hotel near Hauptbahnhof Munich, where it was connected to a screen in a room meant to be the 'surveillance' room. Visitors were invited to pick up the doll, carry it around, and leave it in another room, then others try to find it again as part of a game. Along the way, the doll tells them stories about its dark past. A motion sensor lets it know when to speak to approaching visitors. Meanwhile the gnome was exhibited in the hallway of a gallery hallway and consists of a mirror, a screen, two sheets of paper, and a garden gnome. It's about one's own willingness to break certain rules. The mirror challenges the viewer with the request 'do crime,' while their presence is transmitted by the camera further down the corridor, but not recorded. The camera, hidden in a dwarf, directs attention to the viewer, and a 100-euro bill of film money hangs above them. To the right of the door frame are two sheets of paper with pens: 'What is illegal but okay?' and 'What is legal but not okay?' These questions encourage people to question their own boundaries and moral convictions. And perhaps the visitor will accept the invitation and take the 100-euro bill."
     ],
     items: [
       { type: 'video', url: 'gsBKquVRgN4', title: 'Surveillance Doll' }
+      { type: 'image', url: 'bilder/bild30.jpg',  title: 'Il*legal' },
+      { type: 'image', url: 'bilder/bild31.jpg',  title: 'Gnome' }
     ]
   },
   {
@@ -329,13 +326,13 @@ const projects = [
     ]
   },
   {
-    name: 'Photography',
-    slug: 'photography',
+    name: 'Gallery',
+    slug: 'Gallery',
     year: '2025 — ongoing',
     medium: 'Photogram · Infrared · Analogue',
     cover: 'bilder/4cover.jpg',
     description: [
-      "An ongoing collection of experimental photography across different mediums. It includes photograms developed analog, infrared images, and work made with circuit-bending techniques."
+      "An ongoing collection of experimental photography across different mediums. It includes photograms developed analog, infrared images, and images made with circuit-bending techniques."
     ],
     items: [
       { type: 'image', url: 'bilder/bild1.jpg',  title: 'Photogram · 1' },
@@ -346,35 +343,14 @@ const projects = [
       { type: 'image', url: 'bilder/bild6.jpg',  title: 'Photogram · 6' },
       { type: 'image', url: 'bilder/bild8.jpg',  title: 'Photogram · 7' },
       { type: 'image', url: 'bilder/bild11.jpg', title: 'Photogram · 8' },
-      { type: 'image', url: 'bilder/bild17.jpg', title: 'Glitch · 1' },
-      { type: 'image', url: 'bilder/bild18.jpg', title: 'Glitch · 2' },
-      { type: 'image', url: 'bilder/bild19.jpg', title: 'Lino · 1' },
-      { type: 'image', url: 'bilder/bild20.jpg', title: 'Lino · 2' },
-      { type: 'image', url: 'bilder/bild21.jpg', title: 'Lino · 3' },
-      { type: 'image', url: 'bilder/bild22.jpg', title: 'Lino · 4' },
-      { type: 'image', url: 'bilder/bild23.jpg', title: 'Analogconverter · 1' },
-      { type: 'image', url: 'bilder/bild24.jpg', title: 'Analogconverter · 2' },
+      { type: 'image', url: 'bilder/bild18.jpg', title: 'Glitch · 1' },
+      { type: 'image', url: 'bilder/bild20.jpg', title: 'Lino · 1' },
+      { type: 'image', url: 'bilder/bild22.jpg', title: 'Lino · 2' },
+      { type: 'image', url: 'bilder/bild24.jpg', title: 'Analogconverter · 1' },
       { type: 'image', url: 'bilder/bild25.jpg', title: 'Prisma · 1' },
-      { type: 'image', url: 'bilder/bild26.jpg', title: 'Prisma · 2' },
-      { type: 'image', url: 'bilder/bild27.jpg', title: 'Prisma · 3' },
-      { type: 'image', url: 'bilder/bild28.jpg', title: 'Prisma · 4' },
-      { type: 'image', url: 'bilder/bild29.jpg', title: 'Prisma · 5' },
+      { type: 'image', url: 'bilder/bild27.jpg', title: 'Prisma · 2' },
       { type: 'image', url: 'bilder/bild12.jpg', title: 'Infrared · Houseshoes' },
       { type: 'image', url: 'bilder/bild13.jpg', title: 'Infrared · White Goods' }
-    ]
-  },
-  {
-    name: 'Gnome',
-    slug: 'gnome',
-    year: '2025',
-    medium: 'Installation · Interactive Object',
-    cover: 'bilder/5cover.jpg',
-    description: [
-      "The installation was located in the hallway of the studio building and consists of a mirror, a screen, two sheets of paper, and a garden gnome. It's about one's own willingness to break certain rules. The mirror challenges the viewer with the request 'do crime,' while their presence is transmitted by the camera further down the corridor, but not recorded. The camera, hidden in a dwarf, directs attention to the viewer, and a 100-euro bill of film money hangs above them. To the right of the door frame are two sheets of paper with pens: 'What is illegal but okay?' and 'What is legal but not okay?' These questions encourage people to question their own boundaries and moral convictions. And perhaps the visitor will accept the invitation and take the 100-euro bill."
-    ],
-    items: [
-      { type: 'image', url: 'bilder/bild30.jpg',  title: 'Il*legal' },
-      { type: 'image', url: 'bilder/bild31.jpg',  title: 'Do Crime Spiegel' }
     ]
   },
 ];
@@ -408,9 +384,7 @@ function renderHome() {
 
   app.innerHTML = `
     <div class="intro">
-      <p>Hi there, welcome to my page.</p>
-      <p>I use this to showcase some of my past installations and projects I am working on. I'm interested in creating art that questions the current state of the world and the underlying systems that support this, with a focus on inspiring courage and change. I like to do this by adding interactive elements to my work.</p>
-      <p>This page is new and under construction – feel free to have a look or contact me at mail@xarabeit.com - Xara</p>
+      <p>Contact: mail@xarabeit.com</p>
     </div>
     <div class="project-grid">${cards}</div>
   `;
